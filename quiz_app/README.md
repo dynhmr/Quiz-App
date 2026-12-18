@@ -1,4 +1,4 @@
-# lab_3
+# quiz_app
 
 A new Flutter project.
 
